@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #030712;
+  --foreground: #f3f4f6;
+  --card-bg: #0b1117;
+  --border-color: #1f2937;
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #818cf8;
+}
+
+@theme {
+  --color-bg-obsidian: #030712;
+  --color-surface-navy: #0b1117;
+  --color-accent-cyan: #38bdf8;
+  --color-accent-indigo: #818cf8;
+  --color-border-slate: #1f2937;
+  
+  --font-sans: var(--font-geist-sans), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+/* Custom glow utility and animations */
+.glow-cyan {
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+}
+
+.glow-cyan-active:focus, .glow-cyan-active:active {
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+  border-color: #38bdf8 !important;
+}
+
+.glass-card {
+  background: rgba(11, 17, 23, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid #1f2937;
+}
+
+/* Scrollbar styling for high-end terminal look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* Glow transition utility */
+.transition-glow {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
